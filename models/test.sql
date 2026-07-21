@@ -1,6 +1,7 @@
-with src_listings
-as (select * from AIRBNB.RAW.RAW_LISTINGS)
-select 
+
+{{config (alias='SRC_LISTINGS')}}
+
+SELECT
 ID as listing_id,
 LISTING_URL,
 NAME as listing_name,
@@ -10,5 +11,6 @@ HOST_ID,
 PRICE as listing_price,
 CREATED_AT,
 UPDATED_AT
-from
-src_listings)
+FROM {{ source('airbnb_raw', 'RAW_LISTINGS') }}
+
+

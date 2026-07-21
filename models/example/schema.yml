@@ -21,13 +21,14 @@ models:
                 - not_null
 
 sources:
-  - name: test
+  - name: airbnb_raw
     database: airbnb
     schema: raw
     config:
       enabled: true
     tables:
-      - name: raw_hosts  # enabled
+      - name: RAW_HOSTS  # enabled
       - name: RAW_LISTINGS  # not enabled
+      - name: RAW_REVIEWS 
         config:
-          enabled: false
+          enabled: true
