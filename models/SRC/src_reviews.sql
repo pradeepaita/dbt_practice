@@ -1,5 +1,4 @@
 select
-
 LISTING_ID,
 DATE as listing_date,
 REVIEWER_NAME,
